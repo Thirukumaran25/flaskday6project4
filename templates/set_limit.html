@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Set Monthly Spending Limit</h2>
+<form method="POST">
+    {{ form.hidden_tag() }}
+    <div class="mb-3">{{ form.limit.label }} {{ form.limit(class="form-control") }}</div>
+    {{ form.submit(class="btn btn-info") }}
+</form>
+{% endblock %}
